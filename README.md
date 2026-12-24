@@ -28,7 +28,7 @@
 | 20 | 基思·德夫林《数学思维导论》 | 已蒸馏 10 张 | `books/p020-shu-xue-si-wei-dao-lun/` |
 | 21 | 大卫·希尔伯特《几何基础》 | 已蒸馏 10 张 | `books/p021-ji-he-ji-chu/` |
 | 22 | 大栗博司《用数学的语言看世界》 | 已蒸馏 10 张 | `books/p022-yong-shu-xue-de-yu-yan-kan/` |
-| 23 | 威廉·费勒《概率论及其应用》 | 待蒸馏 | `books/p023-gai-lv-lun-ji-qi-ying-yong/` |
+| 23 | 威廉·费勒《概率论及其应用》 | 已蒸馏 10 张 | `books/p023-gai-lv-lun-ji-qi-ying-yong/` |
 | 24 | 安德烈·柯尔莫果洛夫《概率论基本概念》 | 待蒸馏 | `books/p024-gai-lv-lun-ji-ben-gai-nian/` |
 | 25 | 尼可拉·布尔巴基《数学原理》 | 待蒸馏 | `books/p025-shu-xue-yuan-li/` |
 | 26 | 广中平祐《可变思考：数学与创造性思维》 | 待蒸馏 | `books/p026-ke-bian-si-kao-shu-xue-yu/` |
