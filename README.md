@@ -20,7 +20,7 @@
 | 12 | 伦纳德·萨维奇《统计学基础》 | 已蒸馏 9 张 | `books/p012-tong-ji-xue-ji-chu/` |
 | 13 | 伦纳德·蒙洛迪诺《思维简史：从丛林到宇宙》 | 已蒸馏 10 张 | `books/p013-si-wei-jian-shi-cong-cong/` |
 | 14 | 伯特兰·罗素《数学的原则》 | 已蒸馏 10 张 | `books/p014-shu-xue-de-yuan-ze/` |
-| 15 | 保罗·洛克哈特《一个数学家的叹息》 | 待蒸馏 | `books/p015-yi-ge-shu-xue-jia-de-tan-xi/` |
+| 15 | 保罗·洛克哈特《一个数学家的叹息》 | 已蒸馏 10 张 | `books/p015-yi-ge-shu-xue-jia-de-tan-xi/` |
 | 16 | 勒内·笛卡尔《几何学》 | 待蒸馏 | `books/p016-ji-he-xue/` |
 | 17 | 卡尔·B·博耶《数学史》 | 待蒸馏 | `books/p017-shu-xue-shi/` |
 | 18 | 卡尔·弗里德里希·高斯《算术研究》 | 待蒸馏 | `books/p018-suan-shu-yan-jiu/` |
