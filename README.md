@@ -10,14 +10,14 @@
 | 2 | P.-S. 拉普拉斯《关于概率的哲学随笔》 | 已蒸馏 10 张 | `books/p002-guan-yu-gai-lv-de-zhe-xue/` |
 | 3 | 乔丹·艾伦伯格《几何学的力量》 | 已蒸馏 10 张 | `books/p003-ji-he-xue-de-li-liang/` |
 | 4 | 乔丹·艾伦伯格《魔鬼数学：大数据时代，数学思维的力量》 | 已蒸馏 10 张 | `books/p004-mo-gui-shu-xue-da-shu-ju/` |
-| 5 | 乔治·伽莫夫《从一到无穷大》 | 已蒸馏 9 张 | `books/p005-cong-yi-dao-wu-qiong-da/` |
+| 5 | 乔治·伽莫夫《从一到无穷大》 | 已蒸馏 10 张 | `books/p005-cong-yi-dao-wu-qiong-da/` |
 | 6 | 乔治·博克斯、格威利姆·詹金斯《时间序列分析》 | 已蒸馏 10 张 | `books/p006-shi-jian-xu-lie-fen-xi/` |
 | 7 | 乔治·布尔《逻辑的数学分析》 | 已蒸馏 10 张 | `books/p007-luo-ji-de-shu-xue-fen-xi/` |
-| 8 | 乔治·波利亚《怎样解题》 | 已蒸馏 9 张 | `books/p008-zen-yang-jie-ti/` |
+| 8 | 乔治·波利亚《怎样解题》 | 已蒸馏 10 张 | `books/p008-zen-yang-jie-ti/` |
 | 9 | 乔治·波利亚《数学的发现》 | 已蒸馏 10 张 | `books/p009-shu-xue-de-fa-xian/` |
 | 10 | 《九章算术》 | 已蒸馏 10 张 | `books/p010-jiu-zhang-suan-shu/` |
 | 11 | 伊恩·斯图尔特《数学的本质》 | 已蒸馏 10 张 | `books/p011-shu-xue-de-ben-zhi/` |
-| 12 | 伦纳德·萨维奇《统计学基础》 | 已蒸馏 9 张 | `books/p012-tong-ji-xue-ji-chu/` |
+| 12 | 伦纳德·萨维奇《统计学基础》 | 已蒸馏 10 张 | `books/p012-tong-ji-xue-ji-chu/` |
 | 13 | 伦纳德·蒙洛迪诺《思维简史：从丛林到宇宙》 | 已蒸馏 10 张 | `books/p013-si-wei-jian-shi-cong-cong/` |
 | 14 | 伯特兰·罗素《数学的原则》 | 已蒸馏 10 张 | `books/p014-shu-xue-de-yuan-ze/` |
 | 15 | 保罗·洛克哈特《一个数学家的叹息》 | 已蒸馏 10 张 | `books/p015-yi-ge-shu-xue-jia-de-tan-xi/` |
@@ -50,7 +50,7 @@
 | 42 | 约翰·梅纳德·凯恩斯《论概率》 | 已蒸馏 10 张 | `books/p042-lun-gai-lv/` |
 | 43 | 罗伯特·布利策《数学思维》 | 已蒸馏 13 张 | `books/p043-shu-xue-si-wei/` |
 | 44 | 罗素&怀特海《数学原理》 | 已蒸馏 12 张 | `books/p044-shu-xue-yuan-li/` |
-| 45 | 罗纳德·费希尔《研究者的统计方法》 | 待蒸馏 | `books/p045-yan-jiu-zhe-de-tong-ji-fang/` |
+| 45 | 罗纳德·费希尔《研究者的统计方法》 | 已蒸馏 12 张 | `books/p045-yan-jiu-zhe-de-tong-ji-fang/` |
 | 46 | 艾伦·唐尼《贝叶斯思维》 | 已蒸馏 12 张 | `books/p046-bei-ye-si-si-wei/` |
 | 47 | 莫里斯·克莱因《古今数学思想》 | 已蒸馏 12 张 | `books/p047-gu-jin-shu-xue-si-xiang/` |
 | 48 | 莫里斯·克莱因《数学：确定性的丧失》 | 已蒸馏 11 张 | `books/p048-shu-xue-que-ding-xing-de/` |
@@ -59,14 +59,14 @@
 | 51 | 菲利普·戴维斯&鲁本·赫什《数学经验》 | 已蒸馏 11 张 | `books/p051-shu-xue-jing-yan/` |
 | 52 | 葛泽慧等《博弈论入门》 | 已蒸馏 14 张 | `books/p052-bo-yi-lun-ru-men/` |
 | 53 | 蒂莫西·高尔斯《数学》 | 已蒸馏 13 张 | `books/p053-shu-xue/` |
-| 54 | 马丁·J·奥斯本等《博弈论教程》 | 待蒸馏 | `books/p054-bo-yi-lun-jiao-cheng/` |
+| 54 | 马丁·J·奥斯本等《博弈论教程》 | 已蒸馏 13 张 | `books/p054-bo-yi-lun-jiao-cheng/` |
 | 55 | 马丁·加德纳《科学美国人趣题集》 | 已蒸馏 13 张 | `books/p055-ke-xue-mei-guo-ren-qu-ti-ji/` |
 | 56 | 马库斯·杜·索托伊《数学结构的力量》 | 已蒸馏 12 张 | `books/p056-shu-xue-jie-gou-de-li-liang/` |
 
-共 56 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\数学与统计学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
+共 56 本、600 张 SKILL 卡（每册 10–14 张，下限 7 张）。底本为 `E:\吴翔\书籍\哲学书\名著简牍\数学与统计学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
 
 ## 使用说明
 
 - 卡片遵循统一结构：`R`（原著锚点与转述）/`I`（方法论骨架）/`A1`（原著中的应用）/`A2`（触发场景）/`E`（可执行步骤）/`B`（边界），并附 `related_skills` 与审计信息。
-- 原著解释与当代操作化严格分开：R 段为解析稿的中文转述，不是逐字引文；当代艺术实务、教学与评论的应用须另行标注为迁移。
+- 原著解释与当代操作化严格分开：R 段为解析稿的中文转述，不是逐字引文；当代建模、教学与工程实务的应用须另行标注为迁移。
 - 每册索引见该册 `SKILL-INDEX.md`；总索引见 [SKILL-INDEX.md](SKILL-INDEX.md)。
