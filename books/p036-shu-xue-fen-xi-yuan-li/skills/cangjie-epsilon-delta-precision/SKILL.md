@@ -5,7 +5,7 @@ description: |
 source_book: 沃尔特·鲁丁《数学分析原理》
 source_chapter: 一 表1 第2层；三 2 主张二
 tags: [rudin, rigor, quantifier, cangjie]
-related_skills: [cangjie-completeness-as-foundation, cangjie-checklist-before-apply]
+related_skills: [cangjie-completeness-as-foundation]
 ---
 
 # ε-δ 的用法：把「差不多」换成可核对的界
