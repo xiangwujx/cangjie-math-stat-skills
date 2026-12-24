@@ -16,7 +16,7 @@
 | 8 | 乔治·波利亚《怎样解题》 | 已蒸馏 9 张 | `books/p008-zen-yang-jie-ti/` |
 | 9 | 乔治·波利亚《数学的发现》 | 已蒸馏 10 张 | `books/p009-shu-xue-de-fa-xian/` |
 | 10 | 《九章算术》 | 已蒸馏 10 张 | `books/p010-jiu-zhang-suan-shu/` |
-| 11 | 伊恩·斯图尔特《数学的本质》 | 待蒸馏 | `books/p011-shu-xue-de-ben-zhi/` |
+| 11 | 伊恩·斯图尔特《数学的本质》 | 已蒸馏 10 张 | `books/p011-shu-xue-de-ben-zhi/` |
 | 12 | 伦纳德·萨维奇《统计学基础》 | 待蒸馏 | `books/p012-tong-ji-xue-ji-chu/` |
 | 13 | 伦纳德·蒙洛迪诺《思维简史：从丛林到宇宙》 | 待蒸馏 | `books/p013-si-wei-jian-shi-cong-cong/` |
 | 14 | 伯特兰·罗素《数学的原则》 | 待蒸馏 | `books/p014-shu-xue-de-yuan-ze/` |
