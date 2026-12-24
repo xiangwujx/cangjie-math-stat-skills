@@ -48,7 +48,7 @@
 | 40 | 约翰·冯·诺伊曼《数学家》 | 已蒸馏 10 张 | `books/p040-shu-xue-jia/` |
 | 41 | 约翰·格朗特《对死亡率表的自然与政治观察》 | 已蒸馏 10 张 | `books/p041-dui-si-wang-lv-biao-de-zi/` |
 | 42 | 约翰·梅纳德·凯恩斯《论概率》 | 已蒸馏 10 张 | `books/p042-lun-gai-lv/` |
-| 43 | 罗伯特·布利策《数学思维》 | 待蒸馏 | `books/p043-shu-xue-si-wei/` |
+| 43 | 罗伯特·布利策《数学思维》 | 已蒸馏 13 张 | `books/p043-shu-xue-si-wei/` |
 | 44 | 罗素&怀特海《数学原理》 | 待蒸馏 | `books/p044-shu-xue-yuan-li/` |
 | 45 | 罗纳德·费希尔《研究者的统计方法》 | 待蒸馏 | `books/p045-yan-jiu-zhe-de-tong-ji-fang/` |
 | 46 | 艾伦·唐尼《贝叶斯思维》 | 待蒸馏 | `books/p046-bei-ye-si-si-wei/` |
