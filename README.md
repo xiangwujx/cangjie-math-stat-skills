@@ -52,7 +52,7 @@
 | 44 | 罗素&怀特海《数学原理》 | 已蒸馏 12 张 | `books/p044-shu-xue-yuan-li/` |
 | 45 | 罗纳德·费希尔《研究者的统计方法》 | 待蒸馏 | `books/p045-yan-jiu-zhe-de-tong-ji-fang/` |
 | 46 | 艾伦·唐尼《贝叶斯思维》 | 已蒸馏 12 张 | `books/p046-bei-ye-si-si-wei/` |
-| 47 | 莫里斯·克莱因《古今数学思想》 | 待蒸馏 | `books/p047-gu-jin-shu-xue-si-xiang/` |
+| 47 | 莫里斯·克莱因《古今数学思想》 | 已蒸馏 12 张 | `books/p047-gu-jin-shu-xue-si-xiang/` |
 | 48 | 莫里斯·克莱因《数学：确定性的丧失》 | 待蒸馏 | `books/p048-shu-xue-que-ding-xing-de/` |
 | 49 | 莫里斯·克莱因《西方文化中的数学》 | 待蒸馏 | `books/p049-xi-fang-wen-hua-zhong-de/` |
 | 50 | 莱斯利·瓦利安特《概率近似正确》 | 待蒸馏 | `books/p050-gai-lv-jin-si-zheng-que/` |
