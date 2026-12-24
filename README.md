@@ -12,7 +12,7 @@
 | 4 | 乔丹·艾伦伯格《魔鬼数学：大数据时代，数学思维的力量》 | 已蒸馏 10 张 | `books/p004-mo-gui-shu-xue-da-shu-ju/` |
 | 5 | 乔治·伽莫夫《从一到无穷大》 | 已蒸馏 9 张 | `books/p005-cong-yi-dao-wu-qiong-da/` |
 | 6 | 乔治·博克斯、格威利姆·詹金斯《时间序列分析》 | 已蒸馏 10 张 | `books/p006-shi-jian-xu-lie-fen-xi/` |
-| 7 | 乔治·布尔《逻辑的数学分析》 | 待蒸馏 | `books/p007-luo-ji-de-shu-xue-fen-xi/` |
+| 7 | 乔治·布尔《逻辑的数学分析》 | 已蒸馏 10 张 | `books/p007-luo-ji-de-shu-xue-fen-xi/` |
 | 8 | 乔治·波利亚《怎样解题》 | 待蒸馏 | `books/p008-zen-yang-jie-ti/` |
 | 9 | 乔治·波利亚《数学的发现》 | 待蒸馏 | `books/p009-shu-xue-de-fa-xian/` |
 | 10 | 《九章算术》 | 待蒸馏 | `books/p010-jiu-zhang-suan-shu/` |
