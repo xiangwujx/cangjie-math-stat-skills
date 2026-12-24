@@ -6,7 +6,7 @@
 
 | # | 书目 | 状态 | 目录 |
 |---|---|---|---|
-| 1 | H.伊夫斯《数学史概论》 | 待蒸馏 | `books/p001-shu-xue-shi-gai-lun/` |
+| 1 | H.伊夫斯《数学史概论》 | 已蒸馏 10 张 | `books/p001-shu-xue-shi-gai-lun/` |
 | 2 | P.-S. 拉普拉斯《关于概率的哲学随笔》 | 待蒸馏 | `books/p002-guan-yu-gai-lv-de-zhe-xue/` |
 | 3 | 乔丹·艾伦伯格《几何学的力量》 | 待蒸馏 | `books/p003-ji-he-xue-de-li-liang/` |
 | 4 | 乔丹·艾伦伯格《魔鬼数学：大数据时代，数学思维的力量》 | 待蒸馏 | `books/p004-mo-gui-shu-xue-da-shu-ju/` |
