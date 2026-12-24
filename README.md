@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1 | H.伊夫斯《数学史概论》 | 已蒸馏 10 张 | `books/p001-shu-xue-shi-gai-lun/` |
 | 2 | P.-S. 拉普拉斯《关于概率的哲学随笔》 | 已蒸馏 10 张 | `books/p002-guan-yu-gai-lv-de-zhe-xue/` |
-| 3 | 乔丹·艾伦伯格《几何学的力量》 | 待蒸馏 | `books/p003-ji-he-xue-de-li-liang/` |
+| 3 | 乔丹·艾伦伯格《几何学的力量》 | 已蒸馏 10 张 | `books/p003-ji-he-xue-de-li-liang/` |
 | 4 | 乔丹·艾伦伯格《魔鬼数学：大数据时代，数学思维的力量》 | 待蒸馏 | `books/p004-mo-gui-shu-xue-da-shu-ju/` |
 | 5 | 乔治·伽莫夫《从一到无穷大》 | 待蒸馏 | `books/p005-cong-yi-dao-wu-qiong-da/` |
 | 6 | 乔治·博克斯、格威利姆·詹金斯《时间序列分析》 | 待蒸馏 | `books/p006-shi-jian-xu-lie-fen-xi/` |
