@@ -54,7 +54,7 @@
 | 46 | 艾伦·唐尼《贝叶斯思维》 | 已蒸馏 12 张 | `books/p046-bei-ye-si-si-wei/` |
 | 47 | 莫里斯·克莱因《古今数学思想》 | 已蒸馏 12 张 | `books/p047-gu-jin-shu-xue-si-xiang/` |
 | 48 | 莫里斯·克莱因《数学：确定性的丧失》 | 已蒸馏 11 张 | `books/p048-shu-xue-que-ding-xing-de/` |
-| 49 | 莫里斯·克莱因《西方文化中的数学》 | 待蒸馏 | `books/p049-xi-fang-wen-hua-zhong-de/` |
+| 49 | 莫里斯·克莱因《西方文化中的数学》 | 已蒸馏 12 张 | `books/p049-xi-fang-wen-hua-zhong-de/` |
 | 50 | 莱斯利·瓦利安特《概率近似正确》 | 待蒸馏 | `books/p050-gai-lv-jin-si-zheng-que/` |
 | 51 | 菲利普·戴维斯&鲁本·赫什《数学经验》 | 待蒸馏 | `books/p051-shu-xue-jing-yan/` |
 | 52 | 葛泽慧等《博弈论入门》 | 待蒸馏 | `books/p052-bo-yi-lun-ru-men/` |
