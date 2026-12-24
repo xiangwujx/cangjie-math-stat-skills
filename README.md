@@ -33,7 +33,7 @@
 | 25 | 尼可拉·布尔巴基《数学原理》 | 已蒸馏 10 张 | `books/p025-shu-xue-yuan-li/` |
 | 26 | 广中平祐《可变思考：数学与创造性思维》 | 已蒸馏 10 张 | `books/p026-ke-bian-si-kao-shu-xue-yu/` |
 | 27 | 库尔特·哥德尔《论〈数学原理〉中的形式不可判定命题》 | 已蒸馏 12 张 | `books/p027-lun-shu-xue-yuan-li-zhong/` |
-| 28 | 弗朗西斯·苏《数学的力量》 | 待蒸馏 | `books/p028-shu-xue-de-li-liang/` |
+| 28 | 弗朗西斯·苏《数学的力量》 | 已蒸馏 11 张 | `books/p028-shu-xue-de-li-liang/` |
 | 29 | 戴维·S·穆尔《统计学的世界》 | 待蒸馏 | `books/p029-tong-ji-xue-de-shi-jie/` |
 | 30 | 斯科特·阿姆斯特朗《预测原理》 | 待蒸馏 | `books/p030-yu-ce-yuan-li/` |
 | 31 | 朱·弗登博格等《博弈论》 | 待蒸馏 | `books/p031-bo-yi-lun/` |
