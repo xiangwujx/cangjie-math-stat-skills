@@ -1,0 +1,450 @@
+[
+ {
+  "idx": "p001",
+  "dir": "p001-shu-xue-shi-gai-lun",
+  "label": "H.伊夫斯《数学史概论》",
+  "author": "H.伊夫斯",
+  "title": "数学史概论",
+  "src": "H.伊夫斯《数学史概论》.md"
+ },
+ {
+  "idx": "p002",
+  "dir": "p002-guan-yu-gai-lv-de-zhe-xue",
+  "label": "P.-S. 拉普拉斯《关于概率的哲学随笔》",
+  "author": "P.-S. 拉普拉斯",
+  "title": "关于概率的哲学随笔",
+  "src": "P.-S. 拉普拉斯《关于概率的哲学随笔》LY.md"
+ },
+ {
+  "idx": "p003",
+  "dir": "p003-ji-he-xue-de-li-liang",
+  "label": "乔丹·艾伦伯格《几何学的力量》",
+  "author": "乔丹·艾伦伯格",
+  "title": "几何学的力量",
+  "src": "乔丹·艾伦伯格《几何学的力量》.md"
+ },
+ {
+  "idx": "p004",
+  "dir": "p004-mo-gui-shu-xue-da-shu-ju",
+  "label": "乔丹·艾伦伯格《魔鬼数学：大数据时代，数学思维的力量》",
+  "author": "乔丹·艾伦伯格",
+  "title": "魔鬼数学：大数据时代，数学思维的力量",
+  "src": "乔丹·艾伦伯格《魔鬼数学：大数据时代，数学思维的力量》.md"
+ },
+ {
+  "idx": "p005",
+  "dir": "p005-cong-yi-dao-wu-qiong-da",
+  "label": "乔治·伽莫夫《从一到无穷大》",
+  "author": "乔治·伽莫夫",
+  "title": "从一到无穷大",
+  "src": "乔治·伽莫夫《从一到无穷大》.md"
+ },
+ {
+  "idx": "p006",
+  "dir": "p006-shi-jian-xu-lie-fen-xi",
+  "label": "乔治·博克斯、格威利姆·詹金斯《时间序列分析》",
+  "author": "乔治·博克斯、格威利姆·詹金斯",
+  "title": "时间序列分析",
+  "src": "乔治·博克斯、格威利姆·詹金斯《时间序列分析》.md"
+ },
+ {
+  "idx": "p007",
+  "dir": "p007-luo-ji-de-shu-xue-fen-xi",
+  "label": "乔治·布尔《逻辑的数学分析》",
+  "author": "乔治·布尔",
+  "title": "逻辑的数学分析",
+  "src": "乔治·布尔《逻辑的数学分析》Y.md"
+ },
+ {
+  "idx": "p008",
+  "dir": "p008-zen-yang-jie-ti",
+  "label": "乔治·波利亚《怎样解题》",
+  "author": "乔治·波利亚",
+  "title": "怎样解题",
+  "src": "乔治·波利亚《怎样解题》.md"
+ },
+ {
+  "idx": "p009",
+  "dir": "p009-shu-xue-de-fa-xian",
+  "label": "乔治·波利亚《数学的发现》",
+  "author": "乔治·波利亚",
+  "title": "数学的发现",
+  "src": "乔治·波利亚《数学的发现》.md"
+ },
+ {
+  "idx": "p010",
+  "dir": "p010-jiu-zhang-suan-shu",
+  "label": "《九章算术》",
+  "author": "",
+  "title": "九章算术",
+  "src": "九章算术.md"
+ },
+ {
+  "idx": "p011",
+  "dir": "p011-shu-xue-de-ben-zhi",
+  "label": "伊恩·斯图尔特《数学的本质》",
+  "author": "伊恩·斯图尔特",
+  "title": "数学的本质",
+  "src": "伊恩·斯图尔特《数学的本质》SY.md"
+ },
+ {
+  "idx": "p012",
+  "dir": "p012-tong-ji-xue-ji-chu",
+  "label": "伦纳德·萨维奇《统计学基础》",
+  "author": "伦纳德·萨维奇",
+  "title": "统计学基础",
+  "src": "伦纳德·萨维奇《统计学基础》.md"
+ },
+ {
+  "idx": "p013",
+  "dir": "p013-si-wei-jian-shi-cong-cong",
+  "label": "伦纳德·蒙洛迪诺《思维简史：从丛林到宇宙》",
+  "author": "伦纳德·蒙洛迪诺",
+  "title": "思维简史：从丛林到宇宙",
+  "src": "伦纳德·蒙洛迪诺《思维简史：从丛林到宇宙》.md"
+ },
+ {
+  "idx": "p014",
+  "dir": "p014-shu-xue-de-yuan-ze",
+  "label": "伯特兰·罗素《数学的原则》",
+  "author": "伯特兰·罗素",
+  "title": "数学的原则",
+  "src": "伯特兰·罗素《数学的原则》LY.md"
+ },
+ {
+  "idx": "p015",
+  "dir": "p015-yi-ge-shu-xue-jia-de-tan-xi",
+  "label": "保罗·洛克哈特《一个数学家的叹息》",
+  "author": "保罗·洛克哈特",
+  "title": "一个数学家的叹息",
+  "src": "保罗·洛克哈特《一个数学家的叹息》.md"
+ },
+ {
+  "idx": "p016",
+  "dir": "p016-ji-he-xue",
+  "label": "勒内·笛卡尔《几何学》",
+  "author": "勒内·笛卡尔",
+  "title": "几何学",
+  "src": "勒内·笛卡尔《几何学》LY.md"
+ },
+ {
+  "idx": "p017",
+  "dir": "p017-shu-xue-shi",
+  "label": "卡尔·B·博耶《数学史》",
+  "author": "卡尔·B·博耶",
+  "title": "数学史",
+  "src": "卡尔·B·博耶《数学史》.md"
+ },
+ {
+  "idx": "p018",
+  "dir": "p018-suan-shu-yan-jiu",
+  "label": "卡尔·弗里德里希·高斯《算术研究》",
+  "author": "卡尔·弗里德里希·高斯",
+  "title": "算术研究",
+  "src": "卡尔·弗里德里希·高斯《算术研究》LY.md"
+ },
+ {
+  "idx": "p019",
+  "dir": "p019-gai-lv-de-zhe-xue-li-lun",
+  "label": "唐纳德·吉利斯《概率的哲学理论》",
+  "author": "唐纳德·吉利斯",
+  "title": "概率的哲学理论",
+  "src": "唐纳德·吉利斯《概率的哲学理论》LY.md"
+ },
+ {
+  "idx": "p020",
+  "dir": "p020-shu-xue-si-wei-dao-lun",
+  "label": "基思·德夫林《数学思维导论》",
+  "author": "基思·德夫林",
+  "title": "数学思维导论",
+  "src": "基思·德夫林《数学思维导论》.md"
+ },
+ {
+  "idx": "p021",
+  "dir": "p021-ji-he-ji-chu",
+  "label": "大卫·希尔伯特《几何基础》",
+  "author": "大卫·希尔伯特",
+  "title": "几何基础",
+  "src": "大卫·希尔伯特《几何基础》SY.md"
+ },
+ {
+  "idx": "p022",
+  "dir": "p022-yong-shu-xue-de-yu-yan-kan",
+  "label": "大栗博司《用数学的语言看世界》",
+  "author": "大栗博司",
+  "title": "用数学的语言看世界",
+  "src": "大栗博司《用数学的语言看世界》.md"
+ },
+ {
+  "idx": "p023",
+  "dir": "p023-gai-lv-lun-ji-qi-ying-yong",
+  "label": "威廉·费勒《概率论及其应用》",
+  "author": "威廉·费勒",
+  "title": "概率论及其应用",
+  "src": "威廉·费勒《概率论及其应用》SY.md"
+ },
+ {
+  "idx": "p024",
+  "dir": "p024-gai-lv-lun-ji-ben-gai-nian",
+  "label": "安德烈·柯尔莫果洛夫《概率论基本概念》",
+  "author": "安德烈·柯尔莫果洛夫",
+  "title": "概率论基本概念",
+  "src": "安德烈·柯尔莫果洛夫《概率论基本概念》SY.md"
+ },
+ {
+  "idx": "p025",
+  "dir": "p025-shu-xue-yuan-li",
+  "label": "尼可拉·布尔巴基《数学原理》",
+  "author": "尼可拉·布尔巴基",
+  "title": "数学原理",
+  "src": "尼可拉·布尔巴基《数学原理》.md"
+ },
+ {
+  "idx": "p026",
+  "dir": "p026-ke-bian-si-kao-shu-xue-yu",
+  "label": "广中平祐《可变思考：数学与创造性思维》",
+  "author": "广中平祐",
+  "title": "可变思考：数学与创造性思维",
+  "src": "广中平祐《可变思考：数学与创造性思维》.md"
+ },
+ {
+  "idx": "p027",
+  "dir": "p027-lun-shu-xue-yuan-li-zhong",
+  "label": "库尔特·哥德尔《论〈数学原理〉中的形式不可判定命题》",
+  "author": "库尔特·哥德尔",
+  "title": "论〈数学原理〉中的形式不可判定命题",
+  "src": "库尔特·哥德尔《论〈数学原理〉中的形式不可判定命题》Y.md"
+ },
+ {
+  "idx": "p028",
+  "dir": "p028-shu-xue-de-li-liang",
+  "label": "弗朗西斯·苏《数学的力量》",
+  "author": "弗朗西斯·苏",
+  "title": "数学的力量",
+  "src": "弗朗西斯·苏《数学的力量》SY.md"
+ },
+ {
+  "idx": "p029",
+  "dir": "p029-tong-ji-xue-de-shi-jie",
+  "label": "戴维·S·穆尔《统计学的世界》",
+  "author": "戴维·S·穆尔",
+  "title": "统计学的世界",
+  "src": "戴维·S·穆尔《统计学的世界》.md"
+ },
+ {
+  "idx": "p030",
+  "dir": "p030-yu-ce-yuan-li",
+  "label": "斯科特·阿姆斯特朗《预测原理》",
+  "author": "斯科特·阿姆斯特朗",
+  "title": "预测原理",
+  "src": "斯科特·阿姆斯特朗《预测原理》.md"
+ },
+ {
+  "idx": "p031",
+  "dir": "p031-bo-yi-lun",
+  "label": "朱·弗登博格等《博弈论》",
+  "author": "朱·弗登博格等",
+  "title": "博弈论",
+  "src": "朱·弗登博格等《博弈论》.md"
+ },
+ {
+  "idx": "p032",
+  "dir": "p032-shu-xue-shi-shen-me",
+  "label": "柯朗、罗宾《数学是什么》",
+  "author": "柯朗、罗宾",
+  "title": "数学是什么",
+  "src": "柯朗、罗宾《数学是什么》.md"
+ },
+ {
+  "idx": "p033",
+  "dir": "p033-ji-he-yuan-ben",
+  "label": "欧几里得《几何原本》",
+  "author": "欧几里得",
+  "title": "几何原本",
+  "src": "欧几里得《几何原本》Y.md"
+ },
+ {
+  "idx": "p034",
+  "dir": "p034-gai-lv-yu-zhe-xue-niu-jin",
+  "label": "毕明安主编《概率与哲学牛津手册》",
+  "author": "毕明安主编",
+  "title": "概率与哲学牛津手册",
+  "src": "毕明安主编《概率与哲学牛津手册》.md"
+ },
+ {
+  "idx": "p035",
+  "dir": "p035-shi-shi",
+  "label": "汉斯·罗斯林《事实》",
+  "author": "汉斯·罗斯林",
+  "title": "事实",
+  "src": "汉斯·罗斯林《事实》.md"
+ },
+ {
+  "idx": "p036",
+  "dir": "p036-shu-xue-fen-xi-yuan-li",
+  "label": "沃尔特·鲁丁《数学分析原理》",
+  "author": "沃尔特·鲁丁",
+  "title": "数学分析原理",
+  "src": "沃尔特·鲁丁《数学分析原理》.md"
+ },
+ {
+  "idx": "p037",
+  "dir": "p037-yu-ce-yuan-li-yu-shi-jian",
+  "label": "海因德曼、阿萨纳索普洛斯《预测：原理与实践》",
+  "author": "海因德曼、阿萨纳索普洛斯",
+  "title": "预测：原理与实践",
+  "src": "海因德曼、阿萨纳索普洛斯《预测：原理与实践》.md"
+ },
+ {
+  "idx": "p038",
+  "dir": "p038-shu-xue-de-yu-san-xia",
+  "label": "米卡埃尔·洛奈《数学的雨伞下》",
+  "author": "米卡埃尔·洛奈",
+  "title": "数学的雨伞下",
+  "src": "米卡埃尔·洛奈《数学的雨伞下》.md"
+ },
+ {
+  "idx": "p039",
+  "dir": "p039-shu-xue-de-jing-shen-si",
+  "label": "米山国藏《数学的精神、思想和方法》",
+  "author": "米山国藏",
+  "title": "数学的精神、思想和方法",
+  "src": "米山国藏《数学的精神、思想和方法》.md"
+ },
+ {
+  "idx": "p040",
+  "dir": "p040-shu-xue-jia",
+  "label": "约翰·冯·诺伊曼《数学家》",
+  "author": "约翰·冯·诺伊曼",
+  "title": "数学家",
+  "src": "约翰·冯·诺伊曼《数学家》SY.md"
+ },
+ {
+  "idx": "p041",
+  "dir": "p041-dui-si-wang-lv-biao-de-zi",
+  "label": "约翰·格朗特《对死亡率表的自然与政治观察》",
+  "author": "约翰·格朗特",
+  "title": "对死亡率表的自然与政治观察",
+  "src": "约翰·格朗特《对死亡率表的自然与政治观察》Y.md"
+ },
+ {
+  "idx": "p042",
+  "dir": "p042-lun-gai-lv",
+  "label": "约翰·梅纳德·凯恩斯《论概率》",
+  "author": "约翰·梅纳德·凯恩斯",
+  "title": "论概率",
+  "src": "约翰·梅纳德·凯恩斯《论概率》.md"
+ },
+ {
+  "idx": "p043",
+  "dir": "p043-shu-xue-si-wei",
+  "label": "罗伯特·布利策《数学思维》",
+  "author": "罗伯特·布利策",
+  "title": "数学思维",
+  "src": "罗伯特·布利策《数学思维》FY.md"
+ },
+ {
+  "idx": "p044",
+  "dir": "p044-shu-xue-yuan-li",
+  "label": "罗素&怀特海《数学原理》",
+  "author": "罗素&怀特海",
+  "title": "数学原理",
+  "src": "罗素&怀特海《数学原理》Y.md"
+ },
+ {
+  "idx": "p045",
+  "dir": "p045-yan-jiu-zhe-de-tong-ji-fang",
+  "label": "罗纳德·费希尔《研究者的统计方法》",
+  "author": "罗纳德·费希尔",
+  "title": "研究者的统计方法",
+  "src": "罗纳德·费希尔《研究者的统计方法》Y.md"
+ },
+ {
+  "idx": "p046",
+  "dir": "p046-bei-ye-si-si-wei",
+  "label": "艾伦·唐尼《贝叶斯思维》",
+  "author": "艾伦·唐尼",
+  "title": "贝叶斯思维",
+  "src": "艾伦·唐尼《贝叶斯思维》FY.md"
+ },
+ {
+  "idx": "p047",
+  "dir": "p047-gu-jin-shu-xue-si-xiang",
+  "label": "莫里斯·克莱因《古今数学思想》",
+  "author": "莫里斯·克莱因",
+  "title": "古今数学思想",
+  "src": "莫里斯·克莱因《古今数学思想》.md"
+ },
+ {
+  "idx": "p048",
+  "dir": "p048-shu-xue-que-ding-xing-de",
+  "label": "莫里斯·克莱因《数学：确定性的丧失》",
+  "author": "莫里斯·克莱因",
+  "title": "数学：确定性的丧失",
+  "src": "莫里斯·克莱因《数学：确定性的丧失》J.md"
+ },
+ {
+  "idx": "p049",
+  "dir": "p049-xi-fang-wen-hua-zhong-de",
+  "label": "莫里斯·克莱因《西方文化中的数学》",
+  "author": "莫里斯·克莱因",
+  "title": "西方文化中的数学",
+  "src": "莫里斯·克莱因《西方文化中的数学》SY.md"
+ },
+ {
+  "idx": "p050",
+  "dir": "p050-gai-lv-jin-si-zheng-que",
+  "label": "莱斯利·瓦利安特《概率近似正确》",
+  "author": "莱斯利·瓦利安特",
+  "title": "概率近似正确",
+  "src": "莱斯利·瓦利安特《概率近似正确》.md"
+ },
+ {
+  "idx": "p051",
+  "dir": "p051-shu-xue-jing-yan",
+  "label": "菲利普·戴维斯&鲁本·赫什《数学经验》",
+  "author": "菲利普·戴维斯&鲁本·赫什",
+  "title": "数学经验",
+  "src": "菲利普·戴维斯&鲁本·赫什《数学经验》SY.md"
+ },
+ {
+  "idx": "p052",
+  "dir": "p052-bo-yi-lun-ru-men",
+  "label": "葛泽慧等《博弈论入门》",
+  "author": "葛泽慧等",
+  "title": "博弈论入门",
+  "src": "葛泽慧等《博弈论入门》.md"
+ },
+ {
+  "idx": "p053",
+  "dir": "p053-shu-xue",
+  "label": "蒂莫西·高尔斯《数学》",
+  "author": "蒂莫西·高尔斯",
+  "title": "数学",
+  "src": "蒂莫西·高尔斯《数学》.md"
+ },
+ {
+  "idx": "p054",
+  "dir": "p054-bo-yi-lun-jiao-cheng",
+  "label": "马丁·J·奥斯本等《博弈论教程》",
+  "author": "马丁·J·奥斯本等",
+  "title": "博弈论教程",
+  "src": "马丁·J·奥斯本等《博弈论教程》.md"
+ },
+ {
+  "idx": "p055",
+  "dir": "p055-ke-xue-mei-guo-ren-qu-ti-ji",
+  "label": "马丁·加德纳《科学美国人趣题集》",
+  "author": "马丁·加德纳",
+  "title": "科学美国人趣题集",
+  "src": "马丁·加德纳《科学美国人趣题集》.md"
+ },
+ {
+  "idx": "p056",
+  "dir": "p056-shu-xue-jie-gou-de-li-liang",
+  "label": "马库斯·杜·索托伊《数学结构的力量》",
+  "author": "马库斯·杜·索托伊",
+  "title": "数学结构的力量",
+  "src": "马库斯·杜·索托伊《数学结构的力量》SY.md"
+ }
+]
