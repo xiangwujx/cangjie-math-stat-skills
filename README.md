@@ -61,7 +61,7 @@
 | 53 | 蒂莫西·高尔斯《数学》 | 已蒸馏 13 张 | `books/p053-shu-xue/` |
 | 54 | 马丁·J·奥斯本等《博弈论教程》 | 待蒸馏 | `books/p054-bo-yi-lun-jiao-cheng/` |
 | 55 | 马丁·加德纳《科学美国人趣题集》 | 已蒸馏 13 张 | `books/p055-ke-xue-mei-guo-ren-qu-ti-ji/` |
-| 56 | 马库斯·杜·索托伊《数学结构的力量》 | 待蒸馏 | `books/p056-shu-xue-jie-gou-de-li-liang/` |
+| 56 | 马库斯·杜·索托伊《数学结构的力量》 | 已蒸馏 12 张 | `books/p056-shu-xue-jie-gou-de-li-liang/` |
 
 共 56 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\数学与统计学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
 
