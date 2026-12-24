@@ -25,7 +25,7 @@
 | 17 | 卡尔·B·博耶《数学史》 | 已蒸馏 10 张 | `books/p017-shu-xue-shi/` |
 | 18 | 卡尔·弗里德里希·高斯《算术研究》 | 已蒸馏 10 张 | `books/p018-suan-shu-yan-jiu/` |
 | 19 | 唐纳德·吉利斯《概率的哲学理论》 | 已蒸馏 10 张 | `books/p019-gai-lv-de-zhe-xue-li-lun/` |
-| 20 | 基思·德夫林《数学思维导论》 | 待蒸馏 | `books/p020-shu-xue-si-wei-dao-lun/` |
+| 20 | 基思·德夫林《数学思维导论》 | 已蒸馏 10 张 | `books/p020-shu-xue-si-wei-dao-lun/` |
 | 21 | 大卫·希尔伯特《几何基础》 | 待蒸馏 | `books/p021-ji-he-ji-chu/` |
 | 22 | 大栗博司《用数学的语言看世界》 | 待蒸馏 | `books/p022-yong-shu-xue-de-yu-yan-kan/` |
 | 23 | 威廉·费勒《概率论及其应用》 | 待蒸馏 | `books/p023-gai-lv-lun-ji-qi-ying-yong/` |
