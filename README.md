@@ -38,7 +38,7 @@
 | 30 | 斯科特·阿姆斯特朗《预测原理》 | 已蒸馏 10 张 | `books/p030-yu-ce-yuan-li/` |
 | 31 | 朱·弗登博格等《博弈论》 | 已蒸馏 11 张 | `books/p031-bo-yi-lun/` |
 | 32 | 柯朗、罗宾《数学是什么》 | 已蒸馏 10 张 | `books/p032-shu-xue-shi-shen-me/` |
-| 33 | 欧几里得《几何原本》 | 待蒸馏 | `books/p033-ji-he-yuan-ben/` |
+| 33 | 欧几里得《几何原本》 | 已蒸馏 12 张 | `books/p033-ji-he-yuan-ben/` |
 | 34 | 毕明安主编《概率与哲学牛津手册》 | 待蒸馏 | `books/p034-gai-lv-yu-zhe-xue-niu-jin/` |
 | 35 | 汉斯·罗斯林《事实》 | 待蒸馏 | `books/p035-shi-shi/` |
 | 36 | 沃尔特·鲁丁《数学分析原理》 | 待蒸馏 | `books/p036-shu-xue-fen-xi-yuan-li/` |
