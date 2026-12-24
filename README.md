@@ -57,7 +57,7 @@
 | 49 | 莫里斯·克莱因《西方文化中的数学》 | 已蒸馏 12 张 | `books/p049-xi-fang-wen-hua-zhong-de/` |
 | 50 | 莱斯利·瓦利安特《概率近似正确》 | 已蒸馏 11 张 | `books/p050-gai-lv-jin-si-zheng-que/` |
 | 51 | 菲利普·戴维斯&鲁本·赫什《数学经验》 | 已蒸馏 11 张 | `books/p051-shu-xue-jing-yan/` |
-| 52 | 葛泽慧等《博弈论入门》 | 待蒸馏 | `books/p052-bo-yi-lun-ru-men/` |
+| 52 | 葛泽慧等《博弈论入门》 | 已蒸馏 14 张 | `books/p052-bo-yi-lun-ru-men/` |
 | 53 | 蒂莫西·高尔斯《数学》 | 待蒸馏 | `books/p053-shu-xue/` |
 | 54 | 马丁·J·奥斯本等《博弈论教程》 | 待蒸馏 | `books/p054-bo-yi-lun-jiao-cheng/` |
 | 55 | 马丁·加德纳《科学美国人趣题集》 | 待蒸馏 | `books/p055-ke-xue-mei-guo-ren-qu-ti-ji/` |
