@@ -13,7 +13,7 @@
 | 5 | 乔治·伽莫夫《从一到无穷大》 | 已蒸馏 9 张 | `books/p005-cong-yi-dao-wu-qiong-da/` |
 | 6 | 乔治·博克斯、格威利姆·詹金斯《时间序列分析》 | 已蒸馏 10 张 | `books/p006-shi-jian-xu-lie-fen-xi/` |
 | 7 | 乔治·布尔《逻辑的数学分析》 | 已蒸馏 10 张 | `books/p007-luo-ji-de-shu-xue-fen-xi/` |
-| 8 | 乔治·波利亚《怎样解题》 | 待蒸馏 | `books/p008-zen-yang-jie-ti/` |
+| 8 | 乔治·波利亚《怎样解题》 | 已蒸馏 9 张 | `books/p008-zen-yang-jie-ti/` |
 | 9 | 乔治·波利亚《数学的发现》 | 待蒸馏 | `books/p009-shu-xue-de-fa-xian/` |
 | 10 | 《九章算术》 | 待蒸馏 | `books/p010-jiu-zhang-suan-shu/` |
 | 11 | 伊恩·斯图尔特《数学的本质》 | 待蒸馏 | `books/p011-shu-xue-de-ben-zhi/` |
