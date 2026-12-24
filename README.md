@@ -42,7 +42,7 @@
 | 34 | 毕明安主编《概率与哲学牛津手册》 | 已蒸馏 10 张 | `books/p034-gai-lv-yu-zhe-xue-niu-jin/` |
 | 35 | 汉斯·罗斯林《事实》 | 已蒸馏 12 张 | `books/p035-shi-shi/` |
 | 36 | 沃尔特·鲁丁《数学分析原理》 | 已蒸馏 11 张 | `books/p036-shu-xue-fen-xi-yuan-li/` |
-| 37 | 海因德曼、阿萨纳索普洛斯《预测：原理与实践》 | 待蒸馏 | `books/p037-yu-ce-yuan-li-yu-shi-jian/` |
+| 37 | 海因德曼、阿萨纳索普洛斯《预测：原理与实践》 | 已蒸馏 10 张 | `books/p037-yu-ce-yuan-li-yu-shi-jian/` |
 | 38 | 米卡埃尔·洛奈《数学的雨伞下》 | 待蒸馏 | `books/p038-shu-xue-de-yu-san-xia/` |
 | 39 | 米山国藏《数学的精神、思想和方法》 | 待蒸馏 | `books/p039-shu-xue-de-jing-shen-si/` |
 | 40 | 约翰·冯·诺伊曼《数学家》 | 待蒸馏 | `books/p040-shu-xue-jia/` |
