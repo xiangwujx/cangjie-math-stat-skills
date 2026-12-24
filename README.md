@@ -46,7 +46,7 @@
 | 38 | 米卡埃尔·洛奈《数学的雨伞下》 | 已蒸馏 10 张 | `books/p038-shu-xue-de-yu-san-xia/` |
 | 39 | 米山国藏《数学的精神、思想和方法》 | 已蒸馏 10 张 | `books/p039-shu-xue-de-jing-shen-si/` |
 | 40 | 约翰·冯·诺伊曼《数学家》 | 已蒸馏 10 张 | `books/p040-shu-xue-jia/` |
-| 41 | 约翰·格朗特《对死亡率表的自然与政治观察》 | 待蒸馏 | `books/p041-dui-si-wang-lv-biao-de-zi/` |
+| 41 | 约翰·格朗特《对死亡率表的自然与政治观察》 | 已蒸馏 10 张 | `books/p041-dui-si-wang-lv-biao-de-zi/` |
 | 42 | 约翰·梅纳德·凯恩斯《论概率》 | 待蒸馏 | `books/p042-lun-gai-lv/` |
 | 43 | 罗伯特·布利策《数学思维》 | 待蒸馏 | `books/p043-shu-xue-si-wei/` |
 | 44 | 罗素&怀特海《数学原理》 | 待蒸馏 | `books/p044-shu-xue-yuan-li/` |
